@@ -4,8 +4,10 @@ Proyecto final de **Visión Computacional con Deep Learning** (Universidad Autó
 
 **Integrantes:** Jaiber Jhoan Obando López · Eduardo Sarmiento Pradilla
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPOSITORIO/blob/main/notebooks/supervision_fraude_bancario.ipynb)
-https://github.com/esarmiento1082/Supervision_operativa_fraude_bancario/notebook/Supervision_Operativa_Fraude_Bancario_Jaiber_Obando_Eduardo_Sarmiento.iptnb
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/esarmiento1082/Supervision_operativa_fraude_bancario/blob/main/notebook/Supervision_Operativa_Fraude_Bancario_Jaiber_Obando_Eduardo_Sarmiento.ipynb)
+
+[Ver notebook en GitHub](https://github.com/esarmiento1082/Supervision_operativa_fraude_bancario/blob/main/notebook/Supervision_Operativa_Fraude_Bancario_Jaiber_Obando_Eduardo_Sarmiento.ipynb)
+
 ## Resumen
 
 Sistema que detecta **celulares** y **dinero** en video de una caja bancaria (entorno simulado) con **Faster R-CNN** y aplica un **motor de reglas** sobre las detecciones para generar alertas de posible fraude, con un registro de auditoría en JSON.
